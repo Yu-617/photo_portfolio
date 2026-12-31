@@ -6,8 +6,16 @@
     "weight": 100,
     "comment": null
   },
+  "red.jpg": {
+    "weight": 150,
+    "comment": null
+  },
   "eva.JPG": {
     "weight": 200,
+    "comment": null
+  },
+  "gradation.JPG": {
+    "weight": 300,
     "comment": null
   },
   "grass.JPG": {
